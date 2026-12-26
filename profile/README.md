@@ -1,37 +1,17 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/openSunOS/.github/main/assets/opensun-wordmark.png" alt="OpenSun" width="720">
-</p>
+<img src="https://raw.githubusercontent.com/openSunOS/.github/main/assets/opensun-wordmark.png" alt="OpenSun" width="640">
 
-<p align="center"><b>An independent operating system, forged from illumos.</b></p>
+OpenSun is an operating system built from illumos source. The kernel, libc, ZFS, DTrace, zones and core
+userland are compiled from illumos-gate and published under our own IPS publisher, `opensun`. It is not a
+Linux distribution.
 
-<p align="center">
-  <a href="https://opensunos.github.io">Website</a> ·
-  <a href="https://opensunos.github.io/#status">Status</a>
-</p>
+Status, December 2026:
 
----
+- illumos-gate builds cleanly (non-DEBUG, commit `e9ca1bbb`)
+- package repository: 559 packages, version 2026.1.0.0
+- installation ISO: in progress
+- no release yet
 
-OpenSun is an open source operating system built on the **illumos** kernel and userland, the open descendant of
-the OpenSolaris code base. It is **not a Linux distribution**. Every OpenSun system package is compiled from a
-pinned illumos-gate commit by our own build pipeline and published by the `opensun` IPS publisher.
+Website: https://opensunos.github.io
 
-### 🔥 Where we are
-
-| | Milestone |
-| --- | --- |
-| ✅ | illumos compiles from source: clean nightly build, no build, ABI or packaging errors |
-| ✅ | OpenSun package repository: 559 packages, publisher `opensun`, version 2026.1.0.0 |
-| 🔨 | First installation ISO (Distribution Constructor) |
-| ⏳ | Boot, install and reboot testing on QEMU/KVM |
-
-There are no downloads yet: the first ISO is still being built and tested.
-
-### Built with
-
-ZFS · DTrace · zones · IPS · the illumos loader. Project tooling is written in Shell, Rust, C++ and Zig.
-
----
-
-<sub>OpenSun is built on <a href="https://illumos.org">illumos</a> (CDDL and other open source licenses; upstream
-copyright notices are preserved). It is an independent project, not affiliated with Oracle Corporation, the former
-Sun Microsystems, the illumos project or OpenIndiana.</sub>
+OpenSun is built on [illumos](https://illumos.org) (CDDL and other open source licenses). It is an independent
+project, not affiliated with Oracle, Sun Microsystems, the illumos project or OpenIndiana.
